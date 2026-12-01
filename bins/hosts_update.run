@@ -23,26 +23,6 @@
 162.159.137.232 cdn.discordapp.com
 162.159.128.233 cdn.discordapp.com
 162.159.135.232 cdn.discordapp.com
-#----------------Github------------------#
-140.82.121.3 github.com
-146.75.22.132 objects.githubusercontent.com
-146.75.22.132 raw.githubusercontent.com
-146.75.22.132 release-assets.githubusercontent.com
-146.75.22.132 private-user-images.githubusercontent.com
-146.75.22.132 gist.githubusercontent.com
-146.75.22.132 avatars.githubusercontent.com
-146.75.22.132 media.githubusercontent.com
-146.75.22.132 avatars0.githubusercontent.com
-146.75.22.132 avatars1.githubusercontent.com
-146.75.22.132 avatars2.githubusercontent.com
-146.75.22.132 avatars3.githubusercontent.com
-146.75.22.132 avatars4.githubusercontent.com
-146.75.22.132 avatars5.githubusercontent.com
-146.75.22.132 avatars6.githubusercontent.com
-146.75.22.132 avatars7.githubusercontent.com
-146.75.22.132 avatars8.githubusercontent.com
-146.75.22.132 camo.githubusercontent.com
-146.75.22.132 cloud.githubusercontent.com
 #----------------DNS-IPv4-----------------#
 8.8.4.4 dns.google
 76.76.2.11 freedns.controld.com

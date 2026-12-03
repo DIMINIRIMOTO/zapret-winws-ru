@@ -252,7 +252,6 @@ if "!ROW_OK!"=="1" (
     set /a ERR_CNT+=1
 )
 
-
 ::(*_*)::
 set "PING_VAL="
 for /f "tokens=*" %%A in ('ping -n 1 -w 1000 !HOST! 2^>nul ^| findstr /i "TTL="') do (

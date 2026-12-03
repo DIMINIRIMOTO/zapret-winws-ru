@@ -421,7 +421,7 @@ echo   3. enabled [UDP]
 echo ==========================================
 ::(*_*)::
 set "GameFilterChoice=0"
-set /p "GameFilterChoice=Mode selection (0-3)"
+set /p "GameFilterChoice=Mode selection (0-3): "
 if "%GameFilterChoice%"=="" set "GameFilterChoice=0"
 ::(*_*)::
 if "%GameFilterChoice%"=="0" (

@@ -20,4 +20,14 @@
 2620:119:fc::2 doh.opendns.com
 2001:67c:930::1 wikimedia-dns.org
 2a09:a707:169:: dns.surfsharkdns.com
+#----------------YouTube-----------------#
+142.250.150.91 i.ytimg.com
+142.250.150.91 i1.ytimg.com
+142.250.150.91 i2.ytimg.com
+142.250.150.91 i3.ytimg.com
+142.250.150.91 i4.ytimg.com
+142.250.150.91 i9.ytimg.com
+142.250.150.91 s.ytimg.com
+142.250.150.91 yt3.ggpht.com
+142.250.150.91 yt4.ggpht.com
 #----------------------------------------#

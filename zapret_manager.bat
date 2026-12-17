@@ -519,7 +519,7 @@ for /f "usebackq delims=" %%A in ("%gameFlagFile%") do (
 )
 ::(*_*)::
 if /i "%GameFilterMode%"=="all" (
-    set "GameFilterStatus=enabled [TCP/UDP]"
+    set "GameFilterStatus=enabled [TCP / UDP]"
     set "GameFilterTCP=1024-65535"
     set "GameFilterUDP=1024-65535"
 ) else if /i "%GameFilterMode%"=="tcp" (
@@ -541,7 +541,7 @@ cls
 echo ==========================================
 echo Game filter mode selection:
 echo   0. disabled
-echo   1. enabled [TCP/UDP]
+echo   1. enabled [TCP / UDP]
 echo   2. enabled [TCP]
 echo   3. enabled [UDP]
 echo ==========================================
